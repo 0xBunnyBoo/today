@@ -1,1 +1,18 @@
-# today
+# Test results and artifacts
+test-results/
+playwright-report/
+test-results/screenshots/
+test-results/synpress-html/
+test-results/synpress-results.json
+
+# Test configuration
+.envw
+.env.test
+.env.synpress.example
+
+# Development files
+*.log
+.DS_Store
+
+# Test README
+tests/synpress/README.md
